@@ -20,6 +20,14 @@ function validateCallback(callback) {
   }
 }
 
+// Only allow the RTSP(S) protocol. FFmpeg treats the "-i" value as a URL that can
+// select arbitrary input protocols/demuxers (e.g. concat:, subfile:, lavfi:, pipe:),
+// some of which can read local files or spawn helper processes. Restricting the
+// scheme prevents that class of argument/protocol injection via a malicious URL.
+function isValidRtspUrl(url) {
+  return typeof url === 'string' && /^rtsps?:\/\//i.test(url);
+}
+
 function runFFmpeg(executable, args, callback) {
   let child;
   let stderr = '';
