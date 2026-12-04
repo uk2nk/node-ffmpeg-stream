@@ -1,5 +1,9 @@
 # node-ffmpeg-stream
 
+> ⚠️ **This package has moved to [`@klabsio/node-ffmpeg-stream`](https://www.npmjs.com/package/@klabsio/node-ffmpeg-stream).**
+> The unscoped `node-ffmpeg-stream` package on npm is no longer maintained.
+> Install the new package with `npm install @klabsio/node-ffmpeg-stream`.
+
 `node-ffmpeg-stream` uses FFmpeg to:
 
 - Convert an RTSP input into an MPEG-TS stream delivered over WebSocket.
