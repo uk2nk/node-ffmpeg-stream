@@ -11,7 +11,7 @@ camera. Supply an RTSP source that your FFmpeg installation can access.
 
 ## Dependencies and requirements
 
-`npm install node-ffmpeg-stream` installs the Node.js package and its npm
+`npm install @klabsio/node-ffmpeg-stream` installs the Node.js package and its npm
 dependency, `ws` (the WebSocket server library), automatically. You do not need
 to install `ws` separately.
 
@@ -51,7 +51,7 @@ player bundle, keep the applicable license notice.
 Install the package:
 
 ```sh
-npm install node-ffmpeg-stream
+npm install @klabsio/node-ffmpeg-stream
 ```
 
 Download FFmpeg from [ffmpeg.org](https://ffmpeg.org/download.html) and check
@@ -66,7 +66,7 @@ ffmpeg -version
 Create a stream in your Node.js server:
 
 ```js
-const { Stream } = require('node-ffmpeg-stream');
+const { Stream } = require('@klabsio/node-ffmpeg-stream');
 
 const stream = new Stream({
   name: 'lobby-camera',
@@ -154,7 +154,7 @@ versions. The clip duration defaults to 5 seconds. A stored recording returns
 a success response describing its path:
 
 ```js
-const { RecordNSnap } = require('node-ffmpeg-stream');
+const { RecordNSnap } = require('@klabsio/node-ffmpeg-stream');
 
 const capture = new RecordNSnap();
 
